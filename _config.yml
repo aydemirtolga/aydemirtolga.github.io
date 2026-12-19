@@ -1,0 +1,15 @@
+title: Tolga Aydemir
+description: Kişisel portfolyo ve blog
+role: DevOps System Engineer
+lang: tr
+url: https://aydemirtolga.github.io
+baseurl: ""
+
+permalink: /blog/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+
+exclude:
+  - README.md
+  - .gitignore

@@ -1,0 +1,15 @@
+---
+layout: default
+title: Blog
+---
+<h1>Blog</h1>
+<ul class="list">
+  {% for post in site.posts %}
+  <li>
+    <a href="{{ post.external_url | default: post.url | relative_url }}">{{ post.title }}</a>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d.%m.%Y" }}</time>
+  </li>
+  {% else %}
+  <li>Henüz yazı yok.</li>
+  {% endfor %}
+</ul>
